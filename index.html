@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>IronPulse Fitness</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">IronPulse</div>
+    <nav>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#membership">Membership</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <a href="#membership" class="btn-primary">Join Now</a>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Push Your Limits</h1>
+        <p>Train harder. Get stronger. Become unstoppable.</p>
+        <a href="#programs" class="btn-primary">Start Training</a>
+    </div>
+</section>
+
+<main>
+
+<section id="programs" class="programs">
+    <h2>Our Programs</h2>
+    <div class="program-grid">
+        <div class="card">
+            <img src="image/weightlift.jpg" alt="Weightlifting">
+            <h3>Weightlifting</h3>
+        </div>
+        <div class="card">
+            <img src="image/yoga.jpg" alt="Yoga">
+            <h3>Yoga</h3>
+        </div>
+        <div class="card">
+            <img src="image/hiit.jpg" alt="HIIT">
+            <h3>HIIT</h3>
+        </div>
+        <div class="card">
+            <img src="image/cardioo.jpg" alt="Cardio">
+            <h3>Cardio</h3>
+        </div>
+    </div>
+</section>
+
+<section id="membership" class="membership">
+    <h2>Membership Plans</h2>
+    <table>
+        <tr>
+            <th>Features</th>
+            <th>Basic</th>
+            <th>Pro</th>
+            <th>Elite</th>
+        </tr>
+        <tr>
+            <td>Gym Access</td>
+            <td>✔</td>
+            <td>✔</td>
+            <td>✔</td>
+        </tr>
+        <tr>
+            <td>Group Classes</td>
+            <td>-</td>
+            <td>✔</td>
+            <td>✔</td>
+        </tr>
+        <tr>
+            <td>Personal Trainer</td>
+            <td>-</td>
+            <td>-</td>
+            <td>✔</td>
+        </tr>
+        <tr>
+            <td>Price</td>
+            <td>$29/mo</td>
+            <td>$59/mo</td>
+            <td>$99/mo</td>
+        </tr>
+    </table>
+</section>
+
+<section class="bmi">
+    <h2>BMI Calculator</h2>
+    <div class="bmi-container">
+        <input type="number" id="height" placeholder="Height (cm)">
+        <input type="number" id="weight" placeholder="Weight (kg)">
+        <button onclick="calculateBMI()" class="btn-primary">Calculate</button>
+        <p id="bmi-result"></p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+    </form>
+    <p id="formMessage"></p>
+</section>
+
+</main>
+
+<footer>
+    <p>Follow us on:
+        <span>Instagram</span> |
+        <span>Facebook</span> |
+        <span>Twitter</span>
+    </p>
+    <p>Mon - Sat: 6:00 AM - 10:00 PM</p>
+</footer>
+
+</body>
+</html>
